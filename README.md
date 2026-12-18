@@ -49,10 +49,3 @@
   </tr>
 </table>
 <br>
-
-## :incoming_envelope: Contact me
-
-<ul>
-  <li><a href="https://www.linkedin.com/in/marcelo-delima/">LinkedIn profile</a></li>
-</ul>
-<br>
